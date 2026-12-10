@@ -1,0 +1,17 @@
+[
+  {
+    "customerId": "demo_customer_analytics",
+    "composioUserId": "demo_customer_analytics",
+    "repo": "acme-demo/web-app",
+    "githubConnectedAccountId": "ca_demoGitHub01",
+    "sheetsConnectedAccountId": "ca_demoSheets01",
+    "spreadsheetId": "1aBcDeMoSpReAdShEeTiD_GitHubActivity",
+    "commitsSheet": "Commits",
+    "issuesSheet": "Issues",
+    "triggers": {
+      "GITHUB_COMMIT_EVENT": "ti_demoCommit01",
+      "GITHUB_ISSUE_CREATED_TRIGGER": "ti_demoIssueNew01",
+      "GITHUB_ISSUE_UPDATED_TRIGGER": "ti_demoIssueUpd01"
+    }
+  }
+]

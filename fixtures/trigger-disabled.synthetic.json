@@ -1,0 +1,15 @@
+{
+  "id": "msg_demo_notice_0001",
+  "timestamp": "2026-12-01T12:00:00.000Z",
+  "type": "composio.trigger.disabled",
+  "metadata": { "project_id": "pr_demo" },
+  "data": {
+    "id": "ti_demoIssueUpd01",
+    "connected_account_id": "ca_demoGitHub01",
+    "trigger_name": "GITHUB_ISSUE_UPDATED_TRIGGER",
+    "user_id": "demo_customer_analytics",
+    "trigger_config": { "owner": "acme-demo", "repo": "web-app" },
+    "disabled_at": "2026-12-01T11:59:59.000Z",
+    "disabled_reason": "connection_expired"
+  }
+}

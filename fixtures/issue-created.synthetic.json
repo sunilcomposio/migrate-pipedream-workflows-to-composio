@@ -1,0 +1,26 @@
+{
+  "id": "msg_demo_issue_0001",
+  "timestamp": "2026-12-01T11:00:30.000Z",
+  "type": "composio.trigger.message",
+  "metadata": {
+    "log_id": "log_demo_0002",
+    "trigger_slug": "GITHUB_ISSUE_CREATED_TRIGGER",
+    "trigger_id": "ti_demoIssueNew01",
+    "connected_account_id": "ca_demoGitHub01",
+    "auth_config_id": "ac_demoGitHub",
+    "user_id": "demo_customer_analytics"
+  },
+  "data": {
+    "number": 128,
+    "title": "Checkout total off by one cent",
+    "body": "Seen on orders with three items.",
+    "state": "open",
+    "labels": [{ "name": "bug" }, { "name": "checkout" }],
+    "assignees": [],
+    "user": { "login": "support-bot" },
+    "comments": 0,
+    "created_at": "2026-12-01T11:00:00Z",
+    "updated_at": "2026-12-01T11:00:00Z",
+    "html_url": "https://github.com/acme-demo/web-app/issues/128"
+  }
+}
