@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipedream → Composio · Migration dashboard</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><p class="eyebrow">Migration demo · Local development</p><h1>GitHub activity → Google Sheets</h1>
+<p class="intro">What the Pipedream export contained, how each piece maps to Composio, and every sheet write the new backend has made.</p></header>
+<p id="connection" role="status">Loading database…</p>
+<div id="stats" class="stats"></div>
+
+<section><h2>Migration plan</h2><p class="hint">From <code>pipedream/project_export-*.zip</code> via <code>npm run plan</code>.</p><div id="plan"></div></section>
+<section><h2>Sheet writes</h2><p class="hint">One row per event. <strong>Uncertain</strong> means the append may have happened; run <code>npm run reconcile</code> instead of resending.</p><div id="writes"></div></section>
+<div class="columns">
+<section><h2>Issues</h2><div id="issues"></div></section>
+<section><h2>Commits</h2><div id="commits"></div></section>
+</div>
+<section><h2>Needs attention</h2><div id="attention"></div></section>
+<footer>Read-only view · Refreshes every 5 seconds · Keep this dashboard on localhost</footer>
+</main><script src="/app.js"></script></body></html>
