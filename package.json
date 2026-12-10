@@ -1,0 +1,26 @@
+{
+  "name": "pipedream-to-composio-migration-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.mjs",
+    "plan": "node scripts/plan.mjs",
+    "check-composio": "node --env-file=.env scripts/check-composio.mjs",
+    "setup-triggers": "node --env-file=.env scripts/setup-triggers.mjs",
+    "routes": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/load-routes.mjs",
+    "start": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.mjs",
+    "worker": "node --disable-warning=ExperimentalWarning --env-file=.env src/run-worker.mjs",
+    "reconcile": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/reconcile.mjs",
+    "import-checkpoint": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/import-checkpoint.mjs",
+    "inspect": "node --disable-warning=ExperimentalWarning --env-file=.env scripts/inspect.mjs",
+    "dashboard": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/dashboard.mjs"
+  },
+  "dependencies": {
+    "@composio/core": "0.34.0"
+  }
+}

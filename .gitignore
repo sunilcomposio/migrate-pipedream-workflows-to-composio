@@ -1,0 +1,4 @@
+node_modules/
+data/
+.env
+routes.local.json
